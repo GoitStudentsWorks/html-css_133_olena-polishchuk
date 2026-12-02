@@ -30,24 +30,3 @@ img {
   max-width: 100%;
   height: auto;
 }
-
-.container {
-  width: 100%;
-  max-width: 320px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
-@media only screen and (min-width: 768px) {
-  .container {
-    max-width: 768px;
-    padding: 0 32px;
-  }
-}
-
-@media only screen and (min-width: 1440px) {
-  .container {
-    min-width: 1440px;
-    padding: 0 64px;
-  }
-}
