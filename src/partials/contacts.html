@@ -1,1 +1,86 @@
-<section></section>
+<section id="contacts" class="contacts">
+  <div class="container contacts__container">
+    <div class="contacts__content">
+      <div class="contacts__heading">
+        <h2 class="contacts__title">Bring Your Vision to Life</h2>
+        <p class="contacts__subtitle">
+          You're in the right place. Share your thoughts with us, and we'll
+          collaborate to make your concept a reality.
+        </p>
+      </div>
+
+      <form class="contacts__form">
+        <div class="contacts__field">
+          <label for="name" class="contacts__label">Name*</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            minlength="5"
+            maxlength="64"
+            placeholder="Your name"
+            class="contacts__input"
+            required
+          />
+          <p class="contacts__text--invalid">Error Text</p>
+        </div>
+
+        <div class="contacts__field">
+          <label for="email" class="contacts__label">Email*</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="contacts__input"
+            placeholder="Your email"
+            pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$"
+            required
+          />
+          <p class="contacts__text--invalid">Error Text</p>
+        </div>
+
+        <div class="contacts__field">
+          <label for="message" class="contacts__label"
+            >Describe Your Vision</label
+          >
+          <textarea
+            id="message"
+            name="message"
+            class="contacts__input contacts__input--textarea"
+            maxlength="500"
+            placeholder="Tell us about the concept you're imagining. What's the story? What feeling should it evoke? The more details, the better we can understand your unique style."
+          ></textarea>
+        </div>
+
+        <button type="submit" class="contacts__btn">
+          Start the Conversation
+        </button>
+      </form>
+    </div>
+    <div class="contacts__media">
+      <picture>
+        <source
+          media="(min-width: 1440px)"
+          srcset="
+            ./img/contacts/contacts_desk.jpg    1x,
+            ./img/contacts/contacts_desk@2x.jpg 2x
+          "
+        />
+        <source
+          media="(min-width: 768px)"
+          srcset="
+            ./img/contacts/contacts_tab.jpg    1x,
+            ./img/contacts/contacts_tab@2x.jpg 2x
+          "
+        />
+        <img
+          src="./img/contacts/contacts_mob.jpg"
+          srcset="./img/contacts/contacts_mob@2x.jpg 2x"
+          alt="Sketchbook with garment design sketches, fabric swatches, and a measuring tape on a wooden table"
+          class="contacts__img"
+          loading="lazy"
+        />
+      </picture>
+    </div>
+  </div>
+</section>
