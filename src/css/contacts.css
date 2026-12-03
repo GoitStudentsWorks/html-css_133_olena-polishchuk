@@ -1,6 +1,4 @@
 .contacts__container {
-  padding-top: 64px;
-  padding-bottom: 64px;
   display: flex;
   flex-wrap: wrap;
   gap: 40px;
