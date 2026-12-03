@@ -1,4 +1,4 @@
-WebStudio - Team Project
+Stitch - Team Project
 
 About the Project
 
@@ -8,8 +8,8 @@ The project is a responsive website created using HTML, CSS, and JavaScript. The
 
 Technologies Used
 
-* HTML5
-* CSS3
+* HTML
+* CSS
 * JavaScript
 * Vite
 * Git
