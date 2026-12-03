@@ -1,0 +1,13 @@
+.materials-container{
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+.materials-title{
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 1.2;
+    text-align: center;
+    color: #000;
+    
+}

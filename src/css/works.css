@@ -60,7 +60,13 @@
     max-width: 768px;
   }
 
-  .ourworks-item{
+    .ourworks-item{
     width: calc((100% - 12px) / 2);
+  }
+  .ourworks-title{
+    font-size: 48px;
+  }
+  .ourworks-text{
+    font-size: 18px;
   }
 }
