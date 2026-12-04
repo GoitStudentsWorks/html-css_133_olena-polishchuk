@@ -10,7 +10,13 @@
   margin-bottom: 40px;
 }
 
-.testimonials-list {
+.testimonials-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.testimonials-column {
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -30,14 +36,18 @@
 }
 /* Планшет (від 768px) */
 @media only screen and (min-width: 768px) {
-  .testimonials-list {
+  .testimonials-wrap {
     flex-direction: row;
-    flex-wrap: wrap;
+    gap: 32px;
+  }
+
+  .testimonials-column {
+    width: calc((100% - 32px) / 2);
     gap: 32px;
   }
 
   .testimonials-item {
-    width: calc((100% - 32px) / 2);
+    flex: 1;
   }
 }
 
