@@ -1,0 +1,100 @@
+.manifesto {
+  padding: 64px 0;
+  background-color: #fff;
+}
+@media only screen and (min-width: 1440px) {
+  .manifesto {
+    padding: 112px 0;
+  }
+}
+
+.container {
+}
+@media only screen and (min-width: 1440px) {
+  .manifesto .container {
+    display: flex;
+    align-items: flex-start;
+    gap: 80px;
+  }
+}
+
+.manifesto-header {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 32px;
+  margin-bottom: 80px;
+}
+@media only screen and (min-width: 768px) {
+  .manifesto-header {
+    max-width: 380px;
+  }
+}
+@media only screen and (min-width: 1440px) {
+  .manifesto-header {
+    width: 380px;
+    flex-shrink: 0;
+    margin-bottom: 0;
+  }
+}
+
+.manifesto-title {
+  max-width: 335px;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+  color: #000;
+}
+@media only screen and (min-width: 768px) {
+  .manifesto-title {
+    max-width: 100%;
+  }
+}
+@media only screen and (min-width: 1440px) {
+  .manifesto-title {
+    font-size: 48px;
+  }
+}
+
+.manifesto-desc {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #000;
+}
+.manifesto-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+}
+.manifesto-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  width: calc((100% - 48px) / 2);
+}
+.manifesto-icon {
+  display: block;
+  width: 48px;
+  height: 48px;
+  fill: #000;
+}
+.manifesto-subtitle {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.3;
+  color: #000;
+}
+@media only screen and (min-width: 1440px) {
+  .manifesto-subtitle {
+    font-size: 32px;
+  }
+}
+
+.manifesto-text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #000;
+}
