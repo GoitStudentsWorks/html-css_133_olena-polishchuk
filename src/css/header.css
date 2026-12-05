@@ -115,7 +115,9 @@
 .header-cta:focus-visible,
 .mobile-menu-cta:hover,
 .mobile-menu-cta:focus-visible {
-  background-color: #333;
+  border: 1px solid #000;
+  background-color: #fff;
+  color: #000;
 }
 
 .header-cta {
@@ -184,10 +186,8 @@
 
 .header-logo:focus-visible,
 .header-menu-toggle:focus-visible,
-.header-cta:focus-visible,
 .header-nav-link:focus-visible,
-.mobile-menu-link:focus-visible,
-.mobile-menu-cta:focus-visible {
+.mobile-menu-link:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
 }
