@@ -1,10 +1,10 @@
-import { defineConfig } from 'vite';
 import { glob } from 'glob';
-import injectHTML from 'vite-plugin-html-inject';
-import FullReload from 'vite-plugin-full-reload';
-import SortCss from 'postcss-sort-media-queries';
-import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import SortCss from 'postcss-sort-media-queries';
+import { defineConfig } from 'vite';
+import FullReload from 'vite-plugin-full-reload';
+import injectHTML from 'vite-plugin-html-inject';
 
 const projectRoot = fileURLToPath(new URL('.', import.meta.url));
 const sourceRoot = resolve(projectRoot, 'src');
@@ -20,6 +20,7 @@ export default defineConfig(({ command }) => {
       [command === 'serve' ? 'global' : '_global']: {},
     },
     root: 'src',
+    publicDir: resolve(projectRoot, 'public'),
     build: {
       sourcemap: true,
       rollupOptions: {
