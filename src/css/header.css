@@ -16,13 +16,20 @@
 .header-inner {
   display: flex;
   width: 100%;
-  max-width: 1440px;
+  max-width: 415px;
   height: 72px;
   align-items: center;
   justify-content: space-between;
   margin: 0 auto;
   padding: 0 16px;
   border-bottom: 1px solid #000;
+}
+
+@media only screen and (min-width: 376px) and (max-width: 767.99px) {
+  .header-inner {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
 }
 
 .header-logo {
@@ -231,6 +238,7 @@
 
 @media only screen and (min-width: 768px) {
   .header-inner {
+    max-width: 832px;
     padding-right: 32px;
     padding-left: 32px;
   }
@@ -260,6 +268,7 @@
 
 @media only screen and (min-width: 1440px) {
   .header-inner {
+    max-width: 1568px;
     padding-right: 64px;
     padding-left: 64px;
   }
