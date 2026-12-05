@@ -1,0 +1,65 @@
+
+
+.testimonials-title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.testimonials-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.testimonials-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.testimonials-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 32px;
+  border: 1px solid #000;
+  background-color: #fff;
+}
+.testimonials-author {
+  font-weight: 600;
+}
+/* Планшет (від 768px) */
+@media only screen and (min-width: 768px) {
+  .testimonials-wrap {
+    flex-direction: row;
+    gap: 32px;
+  }
+
+  .testimonials-column {
+    width: calc((100% - 32px) / 2);
+    gap: 32px;
+  }
+
+  .testimonials-item {
+    flex: 1;
+  }
+}
+
+/* Десктоп (від 1440px) */
+@media only screen and (min-width: 1440px) {
+  .testimonials {
+    padding: 112px 0;
+  }
+
+  .testimonials-title {
+    font-size: 48px;
+  }
+
+  .testimonials-text {
+    font-size: 18px;
+  }
+}
