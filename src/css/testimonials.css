@@ -1,5 +1,3 @@
-
-
 .testimonials-title {
   font-weight: 700;
   font-size: 36px;
@@ -32,6 +30,13 @@
 .testimonials-author {
   font-weight: 600;
 }
+
+.testimonials-author::before {
+  content: '—';
+  display: inline-block;
+  margin-right: 0.35em;
+}
+
 /* Планшет (від 768px) */
 @media only screen and (min-width: 768px) {
   .testimonials-wrap {
