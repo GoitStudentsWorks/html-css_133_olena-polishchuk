@@ -1,3 +1,14 @@
+.ourworks {
+  background-color: #fff;
+  padding: 64px 0;
+}
+
+@media only screen and (min-width: 1440px) {
+  .ourworks {
+    padding: 112px 0;
+  }
+}
+
 .ourworks-container{
     display: flex;
     align-items: center;
@@ -10,7 +21,7 @@
     justify-content: flex-start;
     flex-direction: column;
     gap: 24px;
-    padding-bottom: 40px;
+    margin-bottom: 40px;
     width: 100%;
 }
 .ourworks-title{

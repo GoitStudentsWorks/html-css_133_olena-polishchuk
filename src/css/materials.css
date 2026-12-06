@@ -1,3 +1,13 @@
+.materials {
+  padding: 64px 0;
+}
+
+@media only screen and (min-width: 1440px) {
+  .materials {
+    padding: 112px 0;
+  }
+}
+
 .materials-title {
   font-weight: 700;
   font-size: 36px;
@@ -35,7 +45,6 @@
   top: 181px;
   z-index: 1;
   padding: 12px;
-  gap: 12px;
   max-width: 100%;
 }
 .materials-card-title {
@@ -44,6 +53,7 @@
   font-size: 18px;
   line-height: 1.4;
   color: #fff;
+  margin-bottom: 12px;
 }
 .materials-txt {
   font-family: 'Roboto', sans-serif;
@@ -84,5 +94,8 @@
   }
   .materials-content {
     top: 700.94px;
+  }
+  .materials-title{
+    font-size: 48px;
   }
 }
