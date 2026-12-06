@@ -180,4 +180,8 @@
   .contacts__media {
     flex: 0 0 616px;
   }
+
+  .contacts__content {
+    justify-content: center;
+  }
 }
