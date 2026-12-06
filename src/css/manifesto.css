@@ -1,5 +1,12 @@
 .manifesto {
   background-color: #fff;
+  padding: 64px 0;
+}
+
+@media only screen and (min-width: 1440px) {
+  .manifesto {
+    padding: 112px 0;
+  }
 }
 
 .container {
@@ -88,7 +95,7 @@
 
 .manifesto-text {
   font-weight: 400;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.5;
   color: #000;
 }
