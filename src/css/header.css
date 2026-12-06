@@ -17,11 +17,10 @@
   display: flex;
   width: 100%;
   max-width: 375px;
-  height: 72px;
   align-items: center;
   justify-content: space-between;
   margin: 0 auto;
-  padding: 0 16px;
+  padding: 8px 16px;
 }
 
 @media only screen and (min-width: 376px) and (max-width: 767.99px) {
@@ -32,6 +31,8 @@
 }
 
 .header-logo {
+  position: relative;
+  z-index: 30;
   display: inline-flex;
   min-height: 56px;
   flex: 0 0 auto;
@@ -83,6 +84,8 @@
 }
 
 .header-actions {
+  position: relative;
+  z-index: 30;
   display: flex;
   flex: 0 0 auto;
   align-items: center;
@@ -135,6 +138,7 @@
   border-radius: 4px;
   background-color: #fff;
   color: inherit;
+  cursor: pointer;
   text-decoration: none;
   transition:
     background-color 180ms ease,
@@ -193,22 +197,31 @@
 }
 
 .mobile-menu {
-  position: absolute;
-  top: 72px;
-  left: 0;
+  position: fixed;
+  inset: 0;
   z-index: 20;
-  display: none;
+  display: flex;
   width: 100%;
-  height: 448px;
+  height: 100vh;
+  height: 100dvh;
   flex-direction: column;
-  gap: 32px;
-  padding: 32px 16px 40px;
+  overflow-y: auto;
+  padding-top: 72px;
   background-color: #fff;
 }
 
-.mobile-menu:target {
+.mobile-menu[hidden] {
+  display: none;
+}
+
+.mobile-menu-content {
   display: flex;
-  scroll-margin-top: 72px;
+  width: 100%;
+  max-width: 375px;
+  flex-direction: column;
+  gap: 32px;
+  margin: 0 auto;
+  padding: 32px 20px 40px;
 }
 
 .mobile-menu-list {
@@ -226,11 +239,11 @@
   width: 100%;
 }
 
-.header:has(.mobile-menu:target) .header-menu-open {
+.header.is-menu-open .header-menu-open {
   display: none;
 }
 
-.header:has(.mobile-menu:target) .header-menu-close {
+.header.is-menu-open .header-menu-close {
   display: inline-flex;
 }
 
@@ -245,8 +258,8 @@
     display: inline-flex;
   }
 
-  .mobile-menu {
-    height: 408px;
+  .mobile-menu-content {
+    max-width: 768px;
     gap: 0;
     padding: 16px 32px 44px;
   }
@@ -269,6 +282,8 @@
     max-width: 1440px;
     padding-right: 64px;
     padding-left: 64px;
+    padding-top: 0;
+    padding-bottom: 0;
   }
 
   .header-logo {
@@ -288,6 +303,7 @@
 
   .header-nav-link {
     display: inline-block;
+    padding: 24px 0;
     white-space: nowrap;
   }
 
@@ -297,16 +313,25 @@
 
   .header-menu-toggle,
   .mobile-menu,
-  .header:has(.mobile-menu:target) .header-menu-close {
+  .header.is-menu-open .header-menu-close {
     display: none;
   }
 
-  .header #mobile-menu:target {
-    display: none;
-  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html.menu-open {
+  overflow: hidden;
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   .header-nav-link,
   .mobile-menu-link,
   .header-cta,
