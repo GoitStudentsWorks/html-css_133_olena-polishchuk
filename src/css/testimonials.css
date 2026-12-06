@@ -1,3 +1,9 @@
+.testimonials {
+  padding: 64px 0;
+}
+
+
+
 .testimonials-title {
   font-weight: 700;
   font-size: 36px;
@@ -6,16 +12,13 @@
   margin-bottom: 40px;
 }
 
-.testimonials-wrap {
+.testimonials-list {
   display: flex;
   flex-direction: column;
   gap: 16px;
-}
-
-.testimonials-column {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .testimonials-item {
@@ -26,9 +29,19 @@
   padding: 32px;
   border: 1px solid #000;
   background-color: #fff;
+  box-sizing: border-box;
 }
+
+.testimonials-text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
 .testimonials-author {
+  margin: 0;
   font-weight: 600;
+  line-height: 1.5;
 }
 
 .testimonials-author::before {
@@ -37,20 +50,14 @@
   margin-right: 0.35em;
 }
 
-/* Планшет (від 768px) */
+/* Планшет (від 768px) — 2 стовпчики по 3 картки */
 @media only screen and (min-width: 768px) {
-  .testimonials-wrap {
-    flex-direction: row;
+  .testimonials-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(3, auto);
+    grid-auto-flow: column;
     gap: 32px;
-  }
-
-  .testimonials-column {
-    width: calc((100% - 32px) / 2);
-    gap: 32px;
-  }
-
-  .testimonials-item {
-    flex: 1;
   }
 }
 
