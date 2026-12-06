@@ -9,9 +9,10 @@
   }
 }
 
-.principles-title {
-  padding-top: 40px;
-  margin-bottom: 32px;
+.principles .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .principles-heading {
