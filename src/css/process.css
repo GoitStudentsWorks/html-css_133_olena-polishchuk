@@ -1,3 +1,13 @@
+.the-process {
+  padding: 64px 0;
+}
+
+@media only screen and (min-width: 1440px) {
+  .the-process {
+    padding: 112px 0;
+  }
+}
+
 .process-container {
   display: flex;
   flex-direction: column;

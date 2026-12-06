@@ -1,7 +1,8 @@
 .testimonials {
-  padding-top: 64px;
-  padding-bottom: 64px;
+  padding: 64px 0;
 }
+
+
 
 .testimonials-title {
   font-weight: 700;
@@ -63,7 +64,7 @@
 /* Десктоп (від 1440px) */
 @media only screen and (min-width: 1440px) {
   .testimonials {
-    padding: 122px 64px;
+    padding: 112px 0;
   }
 
   .testimonials-title {
